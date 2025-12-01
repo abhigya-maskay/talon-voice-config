@@ -1,0 +1,16 @@
+list: user.system_paths
+hostname: nixos
+-
+user: /home/ave70011
+desktop: /home/ave70011/Desktop
+desk: /home/ave70011/Desktop
+documents: /home/ave70011/Documents
+docks: /home/ave70011/Documents
+downloads: /home/ave70011/Downloads
+music: /home/ave70011/Music
+pictures: /home/ave70011/Pictures
+videos: /home/ave70011/Videos
+talon home: /home/ave70011/.talon
+talon recordings: /home/ave70011/.talon/recordings
+talon user: /home/ave70011/.talon/user
+home: /home/ave70011

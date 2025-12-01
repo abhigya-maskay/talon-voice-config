@@ -4,9 +4,6 @@ tag: user.line_commands
 lend:
     user.deprecate_command("2024-07-30", "lend", "go line end | tail")
     edit.line_end()
-bend:
-    user.deprecate_command("2024-07-30", "bend", "go line start | head")
-    edit.line_start()
 go <number>: edit.jump_line(number)
 go <number> end:
     edit.jump_line(number)
