@@ -1,0 +1,16 @@
+list: user.system_paths
+hostname: BMI-105013
+-
+user: /Users/AbhigyaMaskay
+desktop: /Users/AbhigyaMaskay/Desktop
+desk: /Users/AbhigyaMaskay/Desktop
+documents: /Users/AbhigyaMaskay/Documents
+docks: /Users/AbhigyaMaskay/Documents
+downloads: /Users/AbhigyaMaskay/Downloads
+music: /Users/AbhigyaMaskay/Music
+pictures: /Users/AbhigyaMaskay/Pictures
+videos: /Users/AbhigyaMaskay/Videos
+talon home: /Users/AbhigyaMaskay/.talon
+talon recordings: /Users/AbhigyaMaskay/.talon/recordings
+talon user: /Users/AbhigyaMaskay/.talon/user
+home: /Users/AbhigyaMaskay
